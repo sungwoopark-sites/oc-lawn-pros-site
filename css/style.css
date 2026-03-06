@@ -292,9 +292,9 @@ h4 { font-size: 1rem; font-weight: 600; }
   border: 1px solid rgba(245,166,35,0.5);
   padding: 0.3rem 0.85rem;
   border-radius: 20px;
-  color: #f5c842;
+  color: #f8d050;
 }
-.trust-item.highlight-badge svg { color: #f5c842; }
+.trust-item.highlight-badge svg { color: #f8d050; }
 
 /* ==========================================
    Services Section
@@ -605,13 +605,13 @@ h4 { font-size: 1rem; font-weight: 600; }
 .footer-contact p, .footer-contact address { font-size: 0.875rem; margin-bottom: 0.5rem; }
 .footer-contact a { color: rgba(255,255,255,0.8); }
 .footer-contact a:hover { color: #a8d5a2; }
-.footer-area { color: rgba(255,255,255,0.55); font-size: 0.82rem !important; }
+.footer-area { color: #b0ccb4; font-size: 0.82rem !important; }
 .footer-bottom {
   border-top: 1px solid rgba(255,255,255,0.1);
   padding: 1.25rem;
   text-align: center;
   font-size: 0.8rem;
-  color: rgba(255,255,255,0.4);
+  color: rgba(255,255,255,0.65);
 }
 
 /* ==========================================
