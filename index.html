@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OC Lawn Pro's | Premium Lawn Care Services Orange County</title>
+  <meta name="description" content="OC Lawn Pro's offers premium lawn care and landscaping services throughout Orange County, CA. Mowing, maintenance, sod installation, irrigation, tree services. Call (714) 552-1196.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="OC Lawn Pro's | Premium Lawn Care Services Orange County">
+  <meta property="og:description" content="Professional lawn care and landscaping services throughout Orange County, CA. Fully Licensed & Insured.">
+  <meta property="og:image" content="https://oc-lawn-pros-site.vercel.app/assets/images/hero.webp">
+  <meta property="og:url" content="https://oc-lawn-pros-site.vercel.app/">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" href="/assets/images/favicon.ico">
+
+  <!-- Preload hero image -->
+  <link rel="preload" as="image" href="assets/images/hero.webp">
+
+  <!-- Google Fonts (non-render-blocking) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600&display=swap"></noscript>
+
+  <!-- Critical CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Non-critical animations CSS (non-render-blocking) -->
+  <link rel="stylesheet" href="css/animations.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="css/animations.css"></noscript>
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "OC Lawn Pro's",
+    "url": "https://oc-lawn-pros-site.vercel.app/",
+    "telephone": "(714) 552-1196",
+    "email": "contact@oclawnpros.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Santa Ana",
+      "addressRegion": "CA",
+      "addressCountry": "US"
+    },
+    "image": "https://oc-lawn-pros-site.vercel.app/assets/images/hero.webp",
+    "description": "Premium lawn care and landscaping services throughout Orange County, California.",
+    "areaServed": ["Irvine", "Laguna Beach", "Tustin", "Aliso Viejo", "Lake Forest", "Laguna Hills", "Mission Viejo", "Santa Ana"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#" class="logo-link" aria-label="OC Lawn Pro's Home">
+        <img src="assets/images/logo.webp" alt="OC Lawn Pro's" width="140" height="50" class="logo-img">
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Service Area</a></li>
+          <li><a href="#contact" class="nav-cta">Get a Free Quote</a></li>
+        </ul>
+      </nav>
+      <a href="tel:+17145521196" class="header-phone">(714) 552-1196</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Nav -->
+  <nav class="mobile-nav" id="mobile-nav" aria-hidden="true" aria-label="Mobile navigation">
+    <ul>
+      <li><a href="#services" tabindex="-1">Services</a></li>
+      <li><a href="#about" tabindex="-1">About</a></li>
+      <li><a href="#contact" tabindex="-1">Service Area</a></li>
+      <li><a href="#contact" tabindex="-1">Get a Free Quote</a></li>
+    </ul>
+  </nav>
+
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-bg">
+        <img
+          src="assets/images/hero.webp"
+          alt="Lush green lawn maintained by OC Lawn Pro's"
+          width="1600"
+          height="900"
+          class="hero-bg-img"
+          fetchpriority="high"
+        >
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <p class="hero-eyebrow">Orange County, CA</p>
+        <h1>OC Lawn Pro's</h1>
+        <p class="hero-tagline">Premium Lawn Care Services For A Lush Lawn</p>
+        <p class="hero-desc">Serving Irvine, Laguna Beach, Tustin, Aliso Viejo, Lake Forest, Laguna Hills, Mission Viejo, Santa Ana, and surrounding areas.</p>
+        <div class="hero-badges">
+          <span class="badge">Fully Licensed &amp; Insured</span>
+          <span class="badge">5 Star Reviews</span>
+          <span class="badge">New Customers Get A Discount</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+          <a href="tel:+17145521196" class="btn btn-outline">(714) 552-1196</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Bar -->
+    <section class="trust-bar">
+      <div class="container trust-list">
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Fully Licensed &amp; Insured</span>
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>5 Star Reviews</span>
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Affordable Pricing</span>
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Local Business</span>
+        </div>
+        <div class="trust-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+          <span>Reliable &amp; On Time</span>
+        </div>
+        <div class="trust-item highlight-badge">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon></svg>
+          <span>New Customers Get A Discount</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section reveal" id="services">
+      <div class="container">
+        <h2 class="section-title">Our Services</h2>
+        <p class="section-sub">Comprehensive lawn care and landscaping for residential and commercial properties throughout Orange County.</p>
+
+        <div class="services-grid">
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg>
+            </div>
+            <h3>Lawn Mowing</h3>
+            <p>Professional mowing services to keep your grass at the ideal height. Includes edging, blowing, and weeding for a clean, polished finish.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 1v3M12 20v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M1 12h3M20 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12"></path></svg>
+            </div>
+            <h3>Full Lawn Maintenance</h3>
+            <p>Complete lawn care program covering mowing, weeding, edging, and blowing. Residential full maintenance keeps your property looking its best year-round.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3>Landscape Design</h3>
+            <p>Transform your outdoor space with a custom landscape design tailored to your property's unique characteristics and your personal style preferences.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+            </div>
+            <h3>Yard Clean Up</h3>
+            <p>Seasonal or one-time yard clean up services to remove debris, dead plants, overgrown shrubs, and restore your yard to a neat, well-maintained condition.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+            </div>
+            <h3>Sod Installation</h3>
+            <p>Get a lush, green lawn immediately with professional sod installation. We prepare the soil, lay quality sod, and ensure proper establishment for lasting results.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2a10 10 0 0 1 10 10c0 4-3 9-10 12C5 21 2 16 2 12A10 10 0 0 1 12 2z"></path><path d="M12 6v6l4 2"></path></svg>
+            </div>
+            <h3>Irrigation Install and Repair</h3>
+            <p>Efficient irrigation systems designed and installed to keep your lawn perfectly watered. We also repair and upgrade existing systems to conserve water and improve coverage.</p>
+          </div>
+          <div class="service-card">
+            <div class="service-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M17 8C8 10 5.9 16.17 3.82 22a7 7 0 0 0 3.68-3.5c.76-.93 1.5-1.85 2.5-2.5l1 .5 1-2.5C13.5 12 16 10 17 8z"></path><path d="M5 3a2 2 0 0 1 2 2c0 1.5-.5 2-1 4l-.5 2"></path></svg>
+            </div>
+            <h3>Tree Services</h3>
+            <p>Professional tree trimming, shaping, and maintenance to keep your trees healthy and your property safe. Proper care extends tree life and enhances curb appeal.</p>
+          </div>
+        </div>
+
+        <!-- Residential Package Callout -->
+        <div class="residential-callout">
+          <div class="callout-content">
+            <h3>Residential Maintenance Package</h3>
+            <p>Our standard residential package includes:</p>
+            <ul class="callout-list">
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Mowing
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Weeding
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Edging
+              </li>
+              <li>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                Blowing
+              </li>
+            </ul>
+          </div>
+          <div class="callout-action">
+            <p class="callout-offer">New customers get a discount!</p>
+            <a href="#contact" class="btn btn-primary">Request a Quote</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section reveal" id="about">
+      <div class="container about-grid">
+        <div class="about-images">
+          <img
+            src="assets/images/lawn2.webp"
+            alt="OC Lawn Pro's crew maintaining a lawn"
+            width="600"
+            height="400"
+            loading="lazy"
+            class="about-img-main"
+          >
+          <img
+            src="assets/images/lawn3.webp"
+            alt="Professional lawn mowing in Orange County"
+            width="300"
+            height="300"
+            loading="lazy"
+            class="about-img-secondary"
+          >
+        </div>
+        <div class="about-content">
+          <h2>Your Trusted Lawn Care Partner in Orange County</h2>
+          <p>Welcome to OC Lawn Pro's, your trusted partner for comprehensive lawn care and landscaping services throughout Orange County, California. We understand the importance of a well-maintained property, and our dedicated team provides a full spectrum of solutions to keep your residential or commercial space looking its absolute best, no matter the season.</p>
+          <div class="client-types">
+            <div class="client-type">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path></svg>
+              <span>Residential</span>
+            </div>
+            <div class="client-type">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path></svg>
+              <span>Commercial</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Service Area Section -->
+    <section class="contact-section reveal" id="contact">
+      <div class="container">
+        <h2 class="section-title">Get a Free Quote</h2>
+        <p class="section-sub">Serving all of Orange County. Contact us today and ask about our new customer discount.</p>
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Contact OC Lawn Pro's</h3>
+            <ul class="contact-details">
+              <li>
+                <span class="contact-label">Phone</span>
+                <a href="tel:+17145521196">(714) 552-1196</a>
+              </li>
+              <li>
+                <span class="contact-label">Email</span>
+                <a href="mailto:contact@oclawnpros.com">contact@oclawnpros.com</a>
+              </li>
+              <li>
+                <span class="contact-label">Location</span>
+                <address>Santa Ana, CA</address>
+              </li>
+            </ul>
+            <div class="service-area-box">
+              <h4>Service Area</h4>
+              <p>We proudly serve all of Orange County, including:</p>
+              <ul class="area-list">
+                <li>Irvine</li>
+                <li>Laguna Beach</li>
+                <li>Tustin</li>
+                <li>Aliso Viejo</li>
+                <li>Lake Forest</li>
+                <li>Laguna Hills</li>
+                <li>Mission Viejo</li>
+                <li>Santa Ana</li>
+              </ul>
+            </div>
+          </div>
+          <div class="contact-form-wrap">
+            <form class="contact-form" action="https://formspree.io/f/xyzformspree" method="POST">
+              <h3>Request a Free Quote</h3>
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required autocomplete="name" placeholder="Your full name">
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" autocomplete="tel" placeholder="(714) 555-0000">
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required autocomplete="email" placeholder="you@example.com">
+              </div>
+              <div class="form-group">
+                <label for="service">Service Needed</label>
+                <select id="service" name="service">
+                  <option value="">Select a service...</option>
+                  <option>Lawn Mowing</option>
+                  <option>Full Lawn Maintenance</option>
+                  <option>Landscape Design</option>
+                  <option>Yard Clean Up</option>
+                  <option>Sod Installation</option>
+                  <option>Irrigation Install and Repair</option>
+                  <option>Tree Services</option>
+                  <option>Other</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4" placeholder="Tell us about your property and what you need..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-primary btn-full">Send My Request</button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-inner container">
+      <div class="footer-brand">
+        <img src="assets/images/logo.webp" alt="OC Lawn Pro's" width="130" height="46" loading="lazy">
+        <p>Premium lawn care and landscaping services throughout Orange County, California. Fully Licensed &amp; Insured.</p>
+      </div>
+      <div class="footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Lawn Mowing</a></li>
+          <li><a href="#services">Full Lawn Maintenance</a></li>
+          <li><a href="#services">Landscape Design</a></li>
+          <li><a href="#services">Yard Clean Up</a></li>
+          <li><a href="#services">Sod Installation</a></li>
+          <li><a href="#services">Irrigation &amp; Repair</a></li>
+          <li><a href="#services">Tree Services</a></li>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h4>Contact</h4>
+        <p><a href="tel:+17145521196">(714) 552-1196</a></p>
+        <p><a href="mailto:contact@oclawnpros.com">contact@oclawnpros.com</a></p>
+        <address>Santa Ana, CA</address>
+        <p class="footer-area">Serving all of Orange County</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 OC Lawn Pro's. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

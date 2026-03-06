@@ -1,0 +1,77 @@
+/* ==========================================
+   OC Lawn Pro's - Non-critical animations
+   Loaded deferred (media=print onload pattern)
+   ========================================== */
+
+/* Service card hover shimmer */
+.service-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 60%;
+  height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+  transition: left 0.5s ease;
+  pointer-events: none;
+}
+.service-card { position: relative; overflow: hidden; }
+.service-card:hover::before { left: 150%; }
+
+/* Badge pulse on hero load */
+@keyframes badgeFadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to   { opacity: 1; transform: scale(1); }
+}
+.hero-badges .badge {
+  animation: badgeFadeIn 0.4s ease both;
+}
+.hero-badges .badge:nth-child(1) { animation-delay: 0.3s; }
+.hero-badges .badge:nth-child(2) { animation-delay: 0.45s; }
+.hero-badges .badge:nth-child(3) { animation-delay: 0.6s; }
+
+/* Trust bar items slide in */
+@keyframes trustSlideIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+.trust-item {
+  animation: trustSlideIn 0.4s ease both;
+}
+.trust-item:nth-child(1) { animation-delay: 0.1s; }
+.trust-item:nth-child(2) { animation-delay: 0.15s; }
+.trust-item:nth-child(3) { animation-delay: 0.2s; }
+.trust-item:nth-child(4) { animation-delay: 0.25s; }
+.trust-item:nth-child(5) { animation-delay: 0.3s; }
+.trust-item:nth-child(6) { animation-delay: 0.35s; }
+
+/* Client type icon bounce */
+@keyframes iconBounce {
+  0%, 100% { transform: translateY(0); }
+  50%       { transform: translateY(-4px); }
+}
+.client-type:hover svg {
+  animation: iconBounce 0.6s ease;
+}
+
+/* CTA button pulse */
+@keyframes ctaPulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(58,125,68,0.4); }
+  50%       { box-shadow: 0 0 0 8px rgba(58,125,68,0); }
+}
+.hero-actions .btn-primary {
+  animation: ctaPulse 2.5s ease-in-out 1s 3;
+}
+
+/* Smooth header shadow transition on scroll */
+.site-header { transition: box-shadow 0.3s ease; }
+.site-header.scrolled { box-shadow: 0 2px 20px rgba(30,77,40,0.15); }
+
+@media (prefers-reduced-motion: reduce) {
+  .service-card::before,
+  .hero-badges .badge,
+  .trust-item,
+  .hero-actions .btn-primary {
+    animation: none;
+    transition: none;
+  }
+}

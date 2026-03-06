@@ -1,0 +1,42 @@
+{
+  "business_name": "OC Lawn Pro's",
+  "phone": "(714) 552-1196",
+  "email": "contact@oclawnpros.com",
+  "address": "Santa Ana, CA",
+  "service_area": "Orange County, CA (Irvine, Laguna Beach, Tustin, Aliso Viejo, Lake Forest, Laguna Hills, Mission Viejo, Santa Ana)",
+  "tagline": "Premium Lawn Care Services For A Lush Lawn",
+  "about": "Welcome to OC Lawn Pro's, your trusted partner for comprehensive lawn care and landscaping services throughout Orange County, California. We understand the importance of a well-maintained property, and our dedicated team provides a full spectrum of solutions to keep your residential or commercial space looking its absolute best, no matter the season.",
+  "trust_indicators": [
+    "Fully Licensed & Insured",
+    "5 Star Reviews",
+    "Affordable",
+    "Local Business",
+    "Reliable",
+    "New Customers Get A Discount"
+  ],
+  "residential_included": ["Mowing", "Weeding", "Edging", "Blowing"],
+  "services": [
+    "Lawn Mowing",
+    "Full Lawn Maintenance",
+    "Landscape Design",
+    "Yard Clean Up",
+    "Sod Installation",
+    "Irrigation Install and Repair",
+    "Tree Services"
+  ],
+  "client_types": ["Residential", "Commercial"],
+  "testimonials": [],
+  "brand_colors": {
+    "primary": "#3a7d44",
+    "secondary": "#f5a623",
+    "dark": "#1e4d28"
+  },
+  "images_downloaded": [
+    "assets/images/logo.webp",
+    "assets/images/hero.webp",
+    "assets/images/lawn2.webp",
+    "assets/images/lawn3.webp"
+  ],
+  "original_site": "https://oclawnpros.com/",
+  "notes": "WordPress/Divi site. Phone on site: (714) 552-1196 (differs from lead data (949) 301-8534 — using live site phone). Email from lead: contact@oclawnpros.com. No testimonials on site (Google reviews slider plugin loads reviews externally). Discount offer for new customers present on original site."
+}
